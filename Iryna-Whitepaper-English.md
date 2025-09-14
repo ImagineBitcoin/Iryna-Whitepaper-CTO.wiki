@@ -117,4 +117,4 @@ Every donation, every mural, and every holder adds strength to the message: **Ju
 
 JFI 🕊  
 
-IRYNA X/TWITTER COMMUNITY: https://x.com/i/communities/1964687570727788940
+IRYNA X/TWITTER COMMUNITY: https://x.com/i/communities/1967086885118861460
